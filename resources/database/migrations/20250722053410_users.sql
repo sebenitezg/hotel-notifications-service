@@ -1,0 +1,15 @@
+-- migrate:up
+CREATE TABLE users (
+    id UUID NOT NULL,
+    name VARCHAR(50) NOT NULL UNIQUE,
+    last_name VARCHAR(50) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    country_code VARCHAR(255) NOT NULL,
+    phone_number VARCHAR(20) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+);
+
+-- migrate:down
+DROP TABLE IF EXISTS users;
