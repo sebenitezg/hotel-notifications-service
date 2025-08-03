@@ -2,10 +2,10 @@
 from uuid import UUID
 from sqlalchemy.orm import Session
 
-from src.domain.user_repository import UserRepository
-from src.domain.user_entities import User
+from src.domain.user.service import UserRepository
+from src.domain.user.entities import User
 
-from .user_sqlmodel_model import UserModel
+from .models import UserModel
 
 
 class UserSQLModelRepository(UserRepository):

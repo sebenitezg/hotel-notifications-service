@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from .user_entities import User
+from .entities import User
 from uuid import UUID
 
 class UserRepository(ABC):

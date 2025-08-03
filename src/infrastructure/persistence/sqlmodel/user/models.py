@@ -2,7 +2,7 @@ from uuid import UUID, uuid4
 from sqlmodel import SQLModel, Field
 from datetime import datetime
 
-from src.domain.user_entities import User
+from src.domain.user.entities import User
 
 class UserModel(SQLModel, table=True):
     id: UUID = Field(default=uuid4(), primary_key=True, index=True)
