@@ -16,3 +16,4 @@ __engine = create_engine(__POSTGRES_URL, echo=settings.DATABASE_LOG_QUERIES)
 def get_session() -> Iterator[Session]:
     with Session(__engine) as session:
         yield session
+c
